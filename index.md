@@ -5,7 +5,7 @@ layout: default
 
 ## 👤 Profile {#profile}
 
-Enterprise AI & Cloud Architect with 20+ years of IT leadership experience, including 9+ years as a solutions architecture consultant specializing in AWS and Azure. Bridges the gap between traditional digital transformation and cutting-edge intelligence by combining expertise in hybrid cloud migrations, Kubernetes, and IoT/Edge Computing with advanced GenAI, Agentic Workflows, and Enterprise RAG. A proven technical leader and mentor adept at building secure, cost-optimized, and high-throughput data pipelines that transform unstructured enterprise assets into autonomous systems.
+Enterprise AI and cloud architect with 20+ years of IT leadership, including 9+ years as a solutions architecture consultant (AWS, Azure). Focused on hybrid cloud, Kubernetes, edge/IoT, GenAI, agentic workflows, and enterprise RAG.
 
 ---
 
@@ -14,6 +14,8 @@ Enterprise AI & Cloud Architect with 20+ years of IT leadership experience, incl
 ### 🎯 Specializations
 
 - **Generative AI & LLMs**: Prompt engineering, fine-tuning, RAG systems, agent frameworks
+- **Enterprise AI Architecture**: Multi-agent orchestration, knowledge graphs, AI platform governance
+- **Applied AI Engineering**: Python, FastAPI, PostgreSQL, Qdrant
 - **Edge Computing**: Distributed systems, local AI inference, edge orchestration
 - **Agent Systems**: Multi-agent coordination, autonomous agents, agent orchestration
 - **Cloud Architecture**: Hybrid cloud design, multi-cloud strategies, cloud-native patterns
@@ -27,12 +29,16 @@ Enterprise AI & Cloud Architect with 20+ years of IT leadership experience, incl
 - **Microservices & Event-driven design**
 - **ERP systems & enterprise integration**
 - **IoT & embedded systems**
+- **Enterprise data platforms**: Azure Fabric, Power BI
 
 ### 🛠️ Technologies
 
 - **Cloud**: AWS · Azure · Google Cloud
 - **DevOps**: GitLab CI · Azure DevOps · Jenkins
 - **Languages**: .NET C# · TypeScript · Python · Bash · PowerShell · PHP
+- **AI frameworks**: FastAPI · RAG · Knowledge graphs
+- **Data**: PostgreSQL · Qdrant
+- **Developer tools**: GitHub Copilot · VS Code
 - **Containers**: Docker · Kubernetes · Helm
 - **Infrastructure**: Terraform · Ansible · Pulumi
 
@@ -41,6 +47,18 @@ Enterprise AI & Cloud Architect with 20+ years of IT leadership experience, incl
 ## 🌍 Languages {#languages}
 
 French · English
+
+---
+
+## ⭐ Highlighted Projects {#projects}
+
+| Project | Demonstrates |
+| --- | --- |
+| [poc-gh-task](https://github.com/UtopikPrompt/poc-gh-task) | Enterprise AI automation with LangGraph, FastAPI, PostgreSQL, Kubernetes, GitHub workflows, and approval gates |
+| [inference-platform](https://github.com/UtopikPrompt/inference-platform) | Helm-based llama.cpp inference with OCI releases, hardware-aware storage, and repeatable model-serving deployments |
+| [platform-aws-bootstrap](https://github.com/UtopikCloudTools/platform-aws-bootstrap) | AWS platform foundations with Terraform, GitHub OIDC, IAM boundaries, and environment separation |
+| [agent-roster-for-copilot-chat](https://github.com/UtopikPrompt/agent-roster-for-copilot-chat) | Governed agent orchestration for VS Code with specialists, skills, routing, and permissions |
+| [local-llm-benchmark](https://github.com/UtopikPrompt/local-llm-benchmark) | Local-model evaluation with FastAPI, Ollama/LM Studio orchestration, and quality-latency scoring |
 
 ---
 
