@@ -2,74 +2,53 @@
 layout: default
 ---
 
+# Steeve Gaudreault-Lambert
 
-## 👤 Profile {#profile}
+## Solutions Architect & GenAI Consultant
 
-Enterprise AI & Cloud Architect with 20+ years of IT leadership experience, including 9+ years as a solutions architecture consultant specializing in AWS and Azure. Bridges the gap between traditional digital transformation and cutting-edge intelligence by combining expertise in hybrid cloud migrations, Kubernetes, and IoT/Edge Computing with advanced GenAI, Agentic Workflows, and Enterprise RAG. A proven technical leader and mentor adept at building secure, cost-optimized, and high-throughput data pipelines that transform unstructured enterprise assets into autonomous systems.
+I work across cloud and infrastructure architecture, hands-on delivery, developer platforms, automation, and full-stack systems. My recent public work includes AWS infrastructure, execution tooling, IDE integrations, and AI-assisted delivery workflows.
 
----
-
-## 🚀 Expertise {#expertise}
-
-### 🎯 Specializations
-
-- **Generative AI & LLMs**: Prompt engineering, fine-tuning, RAG systems, agent frameworks
-- **Edge Computing**: Distributed systems, local AI inference, edge orchestration
-- **Agent Systems**: Multi-agent coordination, autonomous agents, agent orchestration
-- **Cloud Architecture**: Hybrid cloud design, multi-cloud strategies, cloud-native patterns
-- **DevOps & SRE**: Infrastructure automation, observability, reliability engineering
-
-### 🏗️ Architecture
-
-- **Cloud infrastructure**: IaaS, PaaS, CaaS, FaaS
-- **Infrastructure as Code**: Terraform, Ansible, Pulumi
-- **Containerization & Orchestration**: Docker, Kubernetes
-- **Microservices & Event-driven design**
-- **ERP systems & enterprise integration**
-- **IoT & embedded systems**
-
-### 🛠️ Technologies
-
-- **Cloud**: AWS · Azure · Google Cloud
-- **DevOps**: GitLab CI · Azure DevOps · Jenkins
-- **Languages**: .NET C# · TypeScript · Python · Bash · PowerShell · PHP
-- **Containers**: Docker · Kubernetes · Helm
-- **Infrastructure**: Terraform · Ansible · Pulumi
+[GitHub](https://github.com/SteeveGL) · [LinkedIn](https://linkedin.com/in/steevegl) · [Email](mailto:steeveglambert@gmail.com)
 
 ---
 
-## 🌍 Languages {#languages}
+## Capabilities
 
-French · English
+### Cloud & platform engineering
 
----
+Contributions to cloud foundations, account-management automation, infrastructure as code, and platform practices that help teams establish repeatable environments.
 
-## 🏢 GitHub Organizations {#organizations}
+### Developer experience & automation
 
-| Organisation | Description |
-| --- | --- |
-| [CatTaler](https://github.com/CatTaler) | Cloud IoT and GenAI platform for remote sensing |
-| [Champions-Infonuagiques](https://github.com/Champions-Infonuagiques) | Cloud technology champions community |
-| [Clutrx](https://github.com/Clutrx) | Digital tools and creative solutions |
-| [UtopikCloudTools](https://github.com/UtopikCloudTools) | Cloud automation and tooling |
-| [UtopikCode](https://github.com/UtopikCode) | Software engineering and code libraries |
-| [UtopikGoodies](https://github.com/UtopikGoodies) | Helpers and tools |
-| [UtopikIO](https://github.com/UtopikIO) | IoT and embedded systems projects |
-| [UtopikLab](https://github.com/UtopikLab) | Research and development labs |
-| [UtopikPrompt](https://github.com/UtopikPrompt) | LLM, agentics and others |
-| [UtopikSandcastle](https://github.com/UtopikSandcastle) | Experimental and sandbox initiatives |
-| [UtopikSolutions](https://github.com/UtopikSolutions) | R&D projects |
+Work on execution contracts, management tooling, IDE integrations, and AI-assisted workflows that make development tasks easier to run and maintain.
+
+### Full-stack & systems engineering
+
+Hands-on implementation across application, infrastructure, and device-oriented systems using Python, JavaScript/TypeScript, Go, and shell tooling.
 
 ---
 
-## 🔗 Connect with Me {#connect}
+## Selected public work
 
-- **GitHub**: [@SteeveGL](https://github.com/SteeveGL)
-- **LinkedIn**: [linkedin.com/in/steevegl](https://linkedin.com/in/steevegl)
-- **Email**: <steeveglambert@gmail.com>
+### Cloud & platform engineering
 
-*Interested in cloud architecture, DevOps transformation, IoT solutions, or technical leadership? Let's connect!*
+- **[platform-aws-bootstrap](https://github.com/UtopikCloudTools/platform-aws-bootstrap)** — Contributed to AWS foundation automation.
+- **[platform-aws-aft-management](https://github.com/UtopikCloudTools/platform-aws-aft-management)** — Contributed to AWS account-management automation.
+
+### Developer experience & automation
+
+- **[aro-mgmt-for-copilot](https://github.com/UtopikPrompt/aro-mgmt-for-copilot)** — Recent work on management and agent tooling for Copilot-oriented workflows.
+- **[quickspaces-execution-contracts](https://github.com/UtopikCode/quickspaces-execution-contracts)** — Go execution contracts for development and automation workflows.
+- **[quickspaces-vscode-extension](https://github.com/UtopikCode/quickspaces-vscode-extension)** — TypeScript integration for Visual Studio Code.
+
+### Full-stack & systems engineering
+
+- **[balena-monitor](https://github.com/SteeveGL/balena-monitor)** — Shell-based device and infrastructure monitoring automation.
+
+In addition to public projects, recent private work spans cloud infrastructure, automation, Python, JavaScript/TypeScript, and full-stack implementation. Private repository names and client-specific details are intentionally omitted.
 
 ---
 
-*Feel free to explore my repositories and reach out if you'd like to collaborate!*
+## Contact
+
+Connect with me on [GitHub](https://github.com/SteeveGL) or [LinkedIn](https://linkedin.com/in/steevegl), or email [steeveglambert@gmail.com](mailto:steeveglambert@gmail.com).
