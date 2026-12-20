@@ -1,0 +1,139 @@
+# Regenerate: d2 --theme 200 --layout elk assets/diagrams/aro-ecosystem.d2 assets/images/aro-ecosystem.svg
+vars: {
+  d2-config: {
+    layout-engine: elk
+    pad: 40
+    title: Aro ecosystem architecture
+    description: The Aro Marketplace catalogs Agents, Skills, and Agent Monitor plugins. Aro Management is a separate VS Code extension that owns Aro dispatch, model policy, and Preflight and Quality review gates.
+  }
+}
+
+classes: {
+  plugin: {
+    shape: rectangle
+    width: 210
+    height: 92
+    style: {
+      border-radius: 14
+      fill: "#112033"
+      stroke: "#2d83aa"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      font-size: 24
+      shadow: true
+    }
+  }
+  runtime: {
+    shape: rectangle
+    width: 230
+    height: 96
+    style: {
+      border-radius: 14
+      fill: "#1b1932"
+      stroke: "#7c68c8"
+      stroke-width: 2
+      font-color: "#f1effb"
+      font-size: 24
+      shadow: true
+    }
+  }
+  gate: {
+    shape: rectangle
+    width: 230
+    height: 92
+    style: {
+      border-radius: 14
+      fill: "#12312f"
+      stroke: "#2dd4bf"
+      stroke-width: 2
+      font-color: "#e5fbf8"
+      font-size: 24
+      shadow: true
+    }
+  }
+  spacer: {
+    shape: rectangle
+    width: 1
+    height: 1
+    style: {
+      opacity: 0
+      stroke-width: 0
+    }
+  }
+}
+
+ecosystem: {
+  grid-rows: 3
+  grid-columns: 4
+  grid-gap: 48
+  vertical-gap: 76
+  style: {
+    opacity: 0
+    stroke-width: 0
+  }
+
+  top-gap-1: {class: spacer}
+  marketplace: {
+    label: "Aro Marketplace\nPlugins"
+    class: runtime
+  }
+  top-gap-2: {class: spacer}
+  management: {
+    label: "Aro Management\nVS Code"
+    class: runtime
+  }
+
+  agents: {
+    label: Aro Agents
+    class: plugin
+  }
+  skills: {
+    label: Aro Skills
+    class: plugin
+  }
+  monitor: {
+    label: Agent Monitor
+    class: plugin
+  }
+  dispatch: {
+    label: "Aro dispatch\nPolicy + tasks"
+    class: plugin
+  }
+
+  bottom-gap-1: {class: spacer}
+  bottom-gap-2: {class: spacer}
+  boundary: {
+    label: "Runtime boundary\nScope guard"
+    class: plugin
+  }
+  review: {
+    label: "Review gates\nPreflight + Quality"
+    class: gate
+  }
+}
+
+ecosystem.marketplace -> ecosystem.agents
+ecosystem.marketplace -> ecosystem.skills
+ecosystem.marketplace -> ecosystem.monitor
+
+ecosystem.management -> ecosystem.marketplace: {
+  label: "Discover + install"
+  style.stroke: "#7c68c8"
+  style.stroke-dash: 5
+  style.font-size: 18
+}
+ecosystem.management -> ecosystem.dispatch: {
+  label: "Owns runtime"
+  style.font-size: 18
+}
+ecosystem.dispatch -> ecosystem.review: {
+  label: "If required"
+  style.stroke: "#2dd4bf"
+  style.font-size: 18
+}
+ecosystem.dispatch -> ecosystem.boundary: {
+  label: "Scope"
+  style.stroke: "#38bdf8"
+  style.stroke-dash: 5
+  style.font-size: 18
+}

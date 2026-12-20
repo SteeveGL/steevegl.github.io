@@ -17,15 +17,29 @@
   <!-- ================= HEADER / NAVIGATION ================= -->
   <header class="site-header">
     <div class="container header-inner">
-      <h1 class="brand" data-text="{{ site.title }}">{{ site.title }}</h1>
-      <p class="subtitle">{{ site.description }}</p>
-
-      <div class="header-social">
-        <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener"
-          aria-label="GitHub">GitHub</a>
-        <a href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener"
-          aria-label="LinkedIn">LinkedIn</a>
-        <a href="mailto:{{ site.email }}" aria-label="Email">Email</a>
+      <div class="hero">
+        <p class="hero__eyebrow"><span></span>Cloud &amp; GenAI Platform Architect</p>
+        <h1 class="brand" data-text="{{ site.title }}">{{ site.title }}</h1>
+        <p class="hero__statement">I design cloud and AI systems engineered to operate, scale and deliver.</p>
+        <div class="hero__actions">
+          <a class="hero__social hero__social--github" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.35 1.08 2.92.83.09-.65.35-1.08.64-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 7.83a9.5 9.5 0 0 1 2.5.34c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            GitHub
+            <svg class="hero__external" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="hero__social hero__social--linkedin" href="https://linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 10v6m0-9v.5m4 8.5v-6m0 2.5c0-3.5 5-3.5 5 0V16"/></svg>
+            LinkedIn
+            <svg class="hero__external" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a class="hero__secondary" href="mailto:{{ site.email }}">Let’s talk</a>
+        </div>
+        <dl class="hero__facts" aria-label="Experience highlights">
+          <div><dt>20+</dt><dd>Years in IT</dd></div>
+          <div><dt>9+</dt><dd>Years in architecture consulting</dd></div>
+          <div><dt>AWS · Azure</dt><dd>Hybrid cloud delivery</dd></div>
+          <div><dt>FR · EN</dt><dd>Bilingual collaboration</dd></div>
+        </dl>
       </div>
     </div>
   </header>

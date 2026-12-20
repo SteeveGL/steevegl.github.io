@@ -1,0 +1,113 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+  }
+}
+
+classes: {
+  aws: {
+    shape: rectangle
+    style: {
+      border-radius: 14
+      fill: "#2a183b"
+      stroke: "#a875e8"
+      stroke-width: 2
+      font-color: "#f1effb"
+      shadow: true
+    }
+  }
+  service: {
+    shape: rectangle
+    style: {
+      border-radius: 14
+      fill: "#112033"
+      stroke: "#2d83aa"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      shadow: true
+    }
+  }
+  data: {
+    shape: cylinder
+    style: {
+      fill: "#12312f"
+      stroke: "#2dd4bf"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      shadow: true
+    }
+  }
+  spacer: {
+    shape: rectangle
+    width: 1
+    height: 1
+    style: {
+      opacity: 0
+      stroke-width: 0
+    }
+  }
+}
+
+architecture: {
+  grid-rows: 3
+  grid-columns: 2
+  grid-gap: 52
+  style: {
+    opacity: 0
+    stroke-width: 0
+  }
+
+  terraform: {
+    class: service
+    label: |md
+      ### Terraform bootstrap
+      Creates OIDC + repository role
+    |
+  }
+  oidc: {
+    class: aws
+    label: |md
+      ### GitHub OIDC provider
+      Token trust
+    |
+  }
+  parameters: {
+    class: data
+    label: |md
+      ### Parameter Store
+      Downstream exports
+    |
+  }
+  sts: {
+    class: aws
+    label: |md
+      ### AWS STS
+      AssumeRoleWithWebIdentity
+    |
+  }
+  actions: {
+    class: service
+    label: |md
+      ### GitHub Actions
+      Short-lived OIDC token
+    |
+  }
+  role: {
+    class: aws
+    label: |md
+      ### Repository IAM role
+      Scoped permissions
+    |
+  }
+}
+
+architecture.terraform -> architecture.oidc: "Create provider"
+architecture.terraform -> architecture.parameters: "Export outputs"
+
+architecture.actions -> architecture.sts: "OIDC JWT"
+architecture.oidc -> architecture.sts: {
+  label: "Validate trust"
+  style.stroke: "#a875e8"
+  style.stroke-dash: 5
+}
+architecture.sts -> architecture.role: "Assume scoped role"

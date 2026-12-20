@@ -1,0 +1,118 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+  }
+}
+
+classes: {
+  service: {
+    shape: rectangle
+    style: {
+      border-radius: 14
+      fill: "#112033"
+      stroke: "#2d83aa"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      shadow: true
+    }
+  }
+  data: {
+    shape: cylinder
+    style: {
+      fill: "#12312f"
+      stroke: "#2dd4bf"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      shadow: true
+    }
+  }
+  external: {
+    shape: rectangle
+    style: {
+      border-radius: 14
+      fill: "#15152a"
+      stroke: "#7c68c8"
+      stroke-width: 2
+      font-color: "#f1effb"
+      shadow: true
+    }
+  }
+}
+
+system: {
+  grid-rows: 3
+  grid-columns: 2
+  grid-gap: 56
+  style: {
+    opacity: 0
+    stroke-width: 0
+  }
+
+  source: {
+    class: external
+    label: |md
+      ### Helm chart
+      Strict validation
+    |
+  }
+  oci: {
+    class: service
+    label: |md
+      ### OCI registry
+      Exact version + digest
+    |
+  }
+  consumer: {
+    class: external
+    label: |md
+      ### Infrastructure values
+      Cluster + topology
+    |
+  }
+  gpu: {
+    class: service
+    label: |md
+      ### GPU profile
+      Deployment + HPA
+    |
+  }
+  cpu: {
+    class: service
+    label: |md
+      ### CPU profile
+      Deployment + HPA
+    |
+  }
+  storage: {
+    class: data
+    label: |md
+      ### Model PVC
+      Retained caches
+    |
+  }
+}
+
+system.source -> system.oci: {
+  label: "Gated publish"
+  style.stroke: "#7c68c8"
+}
+system.oci -> system.consumer: {
+  label: "Pull exact chart"
+  style.stroke: "#38bdf8"
+}
+system.consumer -> system.gpu: {
+  label: "Reviewed values"
+  style.stroke: "#38bdf8"
+}
+system.consumer -> system.cpu: {
+  label: "Reviewed values"
+  style.stroke: "#38bdf8"
+}
+system.gpu -> system.storage: {
+  label: "Mount"
+  style.stroke: "#2dd4bf"
+}
+system.cpu -> system.storage: {
+  label: "Mount"
+  style.stroke: "#2dd4bf"
+}

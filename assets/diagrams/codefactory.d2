@@ -1,0 +1,122 @@
+vars: {
+  d2-config: {
+    layout-engine: elk
+  }
+}
+
+classes: {
+  node: {
+    shape: rectangle
+    style: {
+      border-radius: 14
+      fill: "#112033"
+      stroke: "#2d83aa"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      shadow: true
+    }
+  }
+  data: {
+    shape: cylinder
+    style: {
+      fill: "#12312f"
+      stroke: "#2dd4bf"
+      stroke-width: 2
+      font-color: "#dce8ef"
+      shadow: true
+    }
+  }
+  external: {
+    shape: rectangle
+    style: {
+      border-radius: 14
+      fill: "#15152a"
+      stroke: "#7c68c8"
+      stroke-width: 2
+      font-color: "#f1effb"
+      shadow: true
+    }
+  }
+}
+
+architecture: {
+  grid-rows: 3
+  grid-columns: 2
+  grid-gap: 48
+  style: {
+    opacity: 0
+    stroke-width: 0
+  }
+
+  project: {
+    class: external
+    label: |md
+      ### GitHub Project
+      Ready task
+    |
+  }
+  github: {
+    class: node
+    label: |md
+      ### GitHub Service
+      Queue + GitHub writes
+    |
+  }
+  langgraph: {
+    class: node
+    label: |md
+      ### LangGraph Service
+      Graph execution
+    |
+  }
+  delivery: {
+    class: external
+    label: |md
+      ### PR delivery path
+      Provider + checks
+    |
+  }
+  postgres: {
+    class: data
+    label: |md
+      ### PostgreSQL
+      Separate schemas
+    |
+  }
+  portal: {
+    class: node
+    label: |md
+      ### Management Portal
+      API reader
+    |
+  }
+}
+
+architecture.project -> architecture.github: Webhook
+architecture.github -> architecture.postgres: {
+  label: "Ledger + queue"
+  style.stroke: "#2dd4bf"
+}
+architecture.langgraph -> architecture.postgres: {
+  label: "Claim + checkpoints"
+  style.stroke: "#2dd4bf"
+  style.stroke-dash: 5
+}
+architecture.langgraph -> architecture.github: {
+  label: "Bounded request"
+  style.stroke: "#38bdf8"
+}
+architecture.github -> architecture.delivery: {
+  label: "Branch + PR"
+  style.stroke: "#38bdf8"
+}
+architecture.portal -> architecture.github: {
+  label: "Read"
+  style.stroke: "#7f8c9b"
+  style.stroke-dash: 5
+}
+architecture.portal -> architecture.langgraph: {
+  label: "Read"
+  style.stroke: "#7f8c9b"
+  style.stroke-dash: 5
+}
