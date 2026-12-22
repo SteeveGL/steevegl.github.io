@@ -19,11 +19,11 @@ layout: default
         <span>UtopikPrompt</span>
         <h3>Aro</h3>
       </div>
-      <p>Aro coordinates specialist agents, reusable skills, model routing, and explicit review gates. Native Agent Plugins stay independently installable through the marketplace, while Aro Management remains a separate VS Code extension.</p>
+      <p><strong>Problem.</strong> AI-assisted software work often lacks consistent routing, reusable capabilities, and explicit review boundaries. <strong>Architecture.</strong> Aro separates an independently installable agent and skill marketplace from management, model routing, diagnostics, and Preflight and Quality review gates. <strong>My implementation.</strong> I assembled the ecosystem as public VS Code and Copilot repositories, including the Agent Monitor and Evolution roadmap.</p>
       <ul class="project-proof">
-        <li>Marketplace catalogs agents, skills, and a live Agent Monitor canvas</li>
-        <li>Management provides inventory, routing, diagnostics, and routing insights</li>
-        <li>Preflight and Quality Judges separate plan review from final review</li>
+        <li><strong>Personal implementation:</strong> specialist coordination, reusable agent and skill packaging, routing, and review-gate boundaries</li>
+        <li><strong>Architecture evidence:</strong> Marketplace, Management, Agents, Skills, and Agent Monitor are maintained as separate repositories</li>
+        <li><strong>Project status:</strong> public source ecosystem; source links and roadmap are provided below</li>
       </ul>
       <div class="project-card__tags">
         <span>Agent Plugins</span><span>Model routing</span><span>Review gates</span><span>VS Code</span>

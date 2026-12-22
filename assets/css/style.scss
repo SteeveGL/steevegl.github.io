@@ -74,6 +74,29 @@ body::before {
   z-index: 0;
 }
 
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1000;
+  transform: translateY(-180%);
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  color: #071018;
+  background: var(--color-glow-cyan);
+  font-weight: 750;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+main:focus {
+  outline: none;
+}
+
 // === CONTAINER & GRID ===
 .container {
   max-width: 1200px;
@@ -481,6 +504,12 @@ a {
     color: #fff;
     text-decoration: underline;
   }
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-glow-cyan);
+  outline-offset: 3px;
+  border-radius: var(--radius-sm);
 }
 
 // --- Data Display ---
